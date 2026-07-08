@@ -18,15 +18,27 @@ const App = () => {
         });
     }
     const handleSubmit = (e) => {
-        e.prevenDefault()
+        e.preventDefault()
         console.log(form);
-        axios.post({
+        axios.post(url, {
             chat_id: id,
             text: `${form.firstname} \n${form.lastname} \n${form.message}`
         }).then(res => {
+            
             resetForm()
-        }).then(err => {
-            console.log(err);
+        }).catch(err => {
+            toast.warn("Ma'lumotlarni to'ldiring", {
+                position: "top-right",
+                autoClose: 5000,
+                hideProgressBar: false,
+                closeOnClick: false,
+                pauseOnHover: true,
+                draggable: true,
+                progress: undefined,
+                theme: "light",
+                transition: Bounce,
+            });
+
         })
     }
     return (
