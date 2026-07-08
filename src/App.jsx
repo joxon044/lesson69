@@ -56,7 +56,7 @@ const App = () => {
                     <label htmlFor="">Message</label>
                     <textarea onChange={handLeChange} name="message" value={form.message} placeholder='Enter your message' className='outline-green-400 border border-blue-600 rounded-[5px] py-2 px-3' id=""></textarea>
                 </div>
-                <button onClick={handleSubmit} className='bg-blue-600 text-white py-1.75 px-3 cursor-pointer w-25 text-center rounded-[5px]'>Submit</button>
+                <button onClick={handleSubmit} className='bg-blue-7g00 text-white py-1.75 px-3 cursor-pointer w-25 text-center rounded-[5px]'>Submit</button>
 
             </form>
         </div>
